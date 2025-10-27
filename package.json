@@ -1,6 +1,9 @@
 {
   "name": "horizon",
   "private": true,
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=22.18.0" 
   "scripts": {
     "dev": "turbo run desktop#dev",
     "dev:silent": "SILENCE_WARNINGS=true yarn run dev",
@@ -57,3 +60,4 @@
     "devalue": "^5.4.1"
   }
 }
+ 
